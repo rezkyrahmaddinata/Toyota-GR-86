@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+header {
+    background: url('supra1.png') center/cover;
+    height: 300px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding-top: 120px;
+}
+
+nav {
+    background: #111;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: red;
+}
+
+.container {
+    padding: 20px;
+}
+
+.gallery img {
+    width: 250px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+footer {
+    background: #111;
+    color: rgb(226, 77, 169);
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button {
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.time {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
